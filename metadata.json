@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Dead Rock Records",
+  "description": "The newer 2026 global music distribution platform—replacing Kami Records with a fresh red and gray aesthetic, advanced audio catalog releases, multi-currency royalty analytics, and direct streaming distribution dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
